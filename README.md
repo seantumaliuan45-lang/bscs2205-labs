@@ -9,3 +9,5 @@
 - **Finding:**  Sandwiches are the food that are getting wasted and Fridays has the biggest food waste.
 - **Limits:** 2 days in 1 week can't show a real pattern.
 - **AI use:** Used AI to check the expected output.
+- <img width="832" height="257" alt="image" src="https://github.com/user-attachments/assets/a78fd774-3a16-430f-b855-17d56a14e106" />
+
